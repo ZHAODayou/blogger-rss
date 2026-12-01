@@ -4,7 +4,122 @@
     <title>博主更新追踪 (Instagram + 小红书 + 微博)</title>
     <link>https://www.instagram.com/</link>
     <description>Dayou 追踪的 Instagram、小红书与微博博主更新</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:14:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:45:02 +0000</lastBuildDate>
+    <item>
+      <title>评述员詹俊: 英超超话这轮比赛原来排名前四的球队都没有赢球，伯恩茅斯六连胜后跻身争四集团。各大</title>
+      <link>https://weibo.com/1664207987/RtL2bbTgS</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1664207987/RtL2bbTgS</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>评述员詹俊</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4be52b802794c4a7.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4be52b802794c4a7.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4be52b802794c4a7.jpg"/><br/>英超超话这轮比赛原来排名前四的球队都没有赢球，伯恩茅斯六连胜后跻身争四集团。各大豪门的关键词，阿森纳“幸运”，争议的判罚有待英超裁判委员会的解读；曼城“中场铁三角”磨合成功；热刺要“北伐”；利物浦“疲惫”；切尔西需要“对抗强度”；曼联则是“保级”！ 评述员詹俊的微博视频</description>
+    </item>
+    <item>
+      <title>梁斌penny: 我发现了一个重大商机。。。收购群众自发提交的skills，收集起来卖给大模型公司</title>
+      <link>https://weibo.com/1497035431/RtTFihhIN</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RtTFihhIN</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>梁斌penny</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d4d34b7d93508ad1.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d4d34b7d93508ad1.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d4d34b7d93508ad1.jpg"/><br/>我发现了一个重大商机。。。收购群众自发提交的skills，收集起来卖给大模型公司，群众一个skill 5元，卖大模型公司50 [允悲]<br/>转发 @AIGC·非著名程序员：我最近发现一件挺有意思的事：普通人其实也可以蒸馏大模型。怎么蒸馏呢？很简单。你先用国外最顶级的大模型，比如 Claude、GPT、Gemini 这些最新版本，去做一个东西。做出来效果特别好的话，你就给它下一条指令：请把刚才的制作过程，包括每一步的具体细节（尽可能细），整理成一个 skill。大模型按要求整理好以后，你再把这个 skill 传给国内大模型、或者国外的差一点的模型，让它按步骤完成一模一样的任务。神奇的事就来了：效果惊人的好，产出质量与原版大模型几乎一模一样。这让我想起很多事情。就拿去年爆火的那个 Nano Banana 来说吧，刚出来的时候，国内几乎没有人能做得出来，甚至有人花高价去购买相关的服务和教程。可是后来，当有人把那套“咒语”或者详细步骤给公开出来了以后，国内大模型只要按照这个套路来，也能做得很好。所以，你看，真正牛的不是大模型本身，而是那个知道怎么做的“方法”，或者说，知道如何“蒸馏”的那个人。就好比一本菜谱，顶级大厨按照菜谱做出来的菜，和我们普通人按照菜谱做出来的菜，差距真的不大！ #科技先锋官##How I AI# <a href="https://weibo.com/5078115336/RtLmZrK76">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d4d34b7d93508ad1.jpg"/></description>
+    </item>
+    <item>
+      <title>梁斌penny: 网友来信问，“买了很多内存股，ssd股跌麻了，大模型到底怎么使用内存和ssd的，</title>
+      <link>https://weibo.com/1497035431/RtTfGiODd</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RtTfGiODd</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>梁斌penny</author>
+      <category>微博</category>
+      <description>网友来信问，“买了很多内存股，ssd股跌麻了，大模型到底怎么使用内存和ssd的，是不是后面就不会买了？”我只能从技术上讲，大模型服务需要大量GPU，一般情况下，GPU片上显存是非常稀缺宝贵的资源，除了装下模型权重参数以外，还装下用户会话上下文（kv cache）。然而，海量用户闲置的历史上下文，不可能一直放在显存里，所以需要一个巨大的内存池来存放这些历史上下文数据（俗称冷数据），这就导致内存需求会随着用户量增长而快速膨胀。<br/><br/>那么，SSD 呢？它的作用不是推理加速，而是“存储”和“检查点”。训练大模型时，需要把模型参数、梯度、优化器状态、以及各种中间数据存下来，防止断电、崩溃等意外导致训练从头再来。训练过程动不动就中断一次，要从检查点恢复，这时候 SSD 的读写速度就决定了恢复的速度。<br/><br/>所以，内存和 SSD 在大模型时代的角色是不同的：内存是“工作台”，SSD 是“仓库”。两者缺一不可，未来需求只会增长，不会消失。<br/><br/>最后再说一句：买股票不能只看技术逻辑，更多的是市场情绪和资金流向。技术上讲，内存和 SSD 的需求是真实存在的，但短期涨跌是市场行为，不要因为跌了就怀疑自己的判断，也不要因为涨了就盲目乐观。</description>
+    </item>
+    <item>
+      <title>sniper-china: 漫画书真好看，是Japan还是中国啊。//@想不出来就再等等://@古铁雷斯II</title>
+      <link>https://weibo.com/2215128543/RtUqn1RDt</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RtUqn1RDt</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/19c1ca246e74759a.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/19c1ca246e74759a.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/19c1ca246e74759a.jpg"/><br/>漫画书真好看，是Japan还是中国啊。<br/>转发 @MrG四代目：分享新鲜事 MrG四代目的微博视频 <a href="https://weibo.com/7290923667/RtJoF39l8">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/19c1ca246e74759a.jpg"/></description>
+    </item>
+    <item>
+      <title>sniper-china: 要鼓励异性恋，免费给全国人民发套子。//@南华视频:[#河南99%以上艾滋感染为</title>
+      <link>https://weibo.com/2215128543/RtUnSjenC</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RtUnSjenC</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8a93511aaa7603ad.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8a93511aaa7603ad.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8a93511aaa7603ad.jpg"/><br/>要鼓励异性恋，免费给全国人民发套子。<br/>转发 @南华视频：[#河南99%以上艾滋感染为性传播#] [#河南60岁以上老年人艾滋感染持续增长#] 河南省疾控中心数据显示，当地艾滋病整体处于低流行水平，99%以上感染由性传播导致，其中同性性行为占40%、异性性行为占60%。值得关注的是，60岁以上老年人群感染人数持续增长，2025年报告病例达90例，较去年同期增长11%。目前，当地推动艾滋病早发现早干预。（都市频道） <a href="https://weibo.com/7105384993/RtKZ6z4BM">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8a93511aaa7603ad.jpg"/></description>
+    </item>
+    <item>
+      <title>sniper-china: 要多打打牌，下下棋，看看悬疑电影或剧，也可以小钱闲钱玩玩股票。 预防老年痴呆症。</title>
+      <link>https://weibo.com/2215128543/RtUl7zRj4</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RtUl7zRj4</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <description>要多打打牌，下下棋，看看悬疑电影或剧，也可以小钱闲钱玩玩股票。 预防老年痴呆症。 这个病目前看老人人群比我想象的多得多！ 这个护工也很贵！内地小县城一月五六千还不好请人！大部分老人的退休工资根本负担不起。</description>
+    </item>
+    <item>
+      <title>sniper-china: 老家小城市都要250-300一天。//@水獭otter:过年期间，400一天找不</title>
+      <link>https://weibo.com/2215128543/RtUjT0R7d</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RtUjT0R7d</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/31e0555759540015.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/31e0555759540015.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/31e0555759540015.jpg"/><br/>老家小城市都要250-300一天。<br/>转发 @我的影子君：12月份后上海大量养老院将崩盘？原来是因为缺少护工......大家对此怎么看？ 我的影子君的微博视频 <a href="https://weibo.com/9040411838/Rsib1wTOP">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/31e0555759540015.jpg"/></description>
+    </item>
+    <item>
+      <title>sniper-china: 去门口联通店，把我的一个手机改成副卡，这样可以省点钱（之前是99还是129）。不</title>
+      <link>https://weibo.com/2215128543/RtUdhry2l</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RtUdhry2l</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <description>去门口联通店，把我的一个手机改成副卡，这样可以省点钱（之前是99还是129）。不过我估计我这部甜手机每个月还是250左右。不算港澳漫游。办宽带的师傅让我处理的 我谢谢他。</description>
+    </item>
+    <item>
+      <title>青祙素: 索罗斯当年的左膀右臂Drunkenmiller在2026年11月17日Tomor</title>
+      <link>https://weibo.com/2109928873/RtTOgy60F</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2109928873/RtTOgy60F</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>青祙素</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/3ef0389c66860876.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/3ef0389c66860876.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/3ef0389c66860876.jpg"/><br/>索罗斯当年的左膀右臂Drunkenmiller在2026年11月17日TomorrowX峰会的表态。这位宏观投资传奇已清仓观望，既不做多也不做空美股，称自己从未像现在这样，对未来12个月如此迷茫。尽管经济数据仍强劲，年初看多逻辑全面反转：美联储从降息转向加息。新主席Kevin Warsh不满过去15年宽松政策和通胀超标，市场广度8月见顶......<br/>他的家族办公室13F显示持仓大幅缩减。</description>
+    </item>
+    <item>
+      <title>LoneSchicksal: 一听就是满满昂扬蓬勃的生机…</title>
+      <link>https://weibo.com/1645776681/RtUnP4iEk</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1645776681/RtUnP4iEk</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>LoneSchicksal</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5bb87b6e09b7d9db.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5bb87b6e09b7d9db.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5bb87b6e09b7d9db.jpg"/><br/>一听就是满满昂扬蓬勃的生机…</description>
+    </item>
+    <item>
+      <title>LoneSchicksal: Repost</title>
+      <link>https://weibo.com/1645776681/RtUhPcK0p</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1645776681/RtUhPcK0p</guid>
+      <pubDate>Tue, 01 Dec 2026 12:39:46 +0800</pubDate>
+      <author>LoneSchicksal</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d44d8b7559fd375a.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d44d8b7559fd375a.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d44d8b7559fd375a.jpg"/><br/>Repost<br/>转发 @CCTV国际时讯：据以色列媒体当地时间11月30日晚报道，以色列正直党领导人埃森科特与团结党领导人贝内特举行了谈判。据消息人士透露，双方的谈判“取得重大进展”，可能很快签署联合执政协议。根据以色列媒体此前报道，埃森科特牵头的四党联盟当中目前仅团结党尚未与正直党签署“联合执政协议”。埃森科特近日还与正统党领导人利伯曼就“组建联合政府”展开谈判，并试图争取其加入四党联盟。另据以色列媒体报道，埃森科特已承诺会支持团结党提出的设立“国家调查委员会”建议。总理内塔尼亚胡则在30日晚表示，利库德集团将向总统递交由该党牵头组建新一届政府的建议。（总台记者王寅） CCTV国际时讯的微博视频 <a href="https://weibo.com/1371701597/RtUaJtYyi">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/d44d8b7559fd375a.jpg"/></description>
+    </item>
     <item>
       <title>小白哥乌拉诺斯: DNA Design 宣布DK-102 混天豹配件包，将追加配件 #变形金刚#</title>
       <link>https://weibo.com/1918541453/RtSbbiLCJ</link>
@@ -39,10 +154,13 @@
       <pubDate>Tue, 01 Dec 2026 09:09:19 +0800</pubDate>
       <author>小白哥乌拉诺斯</author>
       <category>微博</category>
-      <description>保罗塞尚，Mont Sainte-Victoire 圣维克多山。 100多年过去了，圣维克多山依旧美丽 [心]</description>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/98f3b926a4cd45a6.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/98f3b926a4cd45a6.jpg" type="image/jpeg" medium="image"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/88d123395039dba8.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/98f3b926a4cd45a6.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/88d123395039dba8.jpg"/><br/>保罗塞尚，Mont Sainte-Victoire 圣维克多山。 100多年过去了，圣维克多山依旧美丽 [心]</description>
     </item>
     <item>
-      <title>梁斌penny: 没有永远的敌人 [泪] // @桌总:打越南前，小平先知会了美帝。。。苏联那会从美帝进口大量粮食，才能养活狗官。。。 #桌总# 。。。// @守正不出奇奇奇:转</title>
+      <title>梁斌penny: 没有永远的敌人 [泪]//@桌总:打越南前，小平先知会了美帝。。。苏联那会从美帝</title>
       <link>https://weibo.com/1497035431/RtSK0f7YY</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RtSK0f7YY</guid>
       <pubDate>Tue, 01 Dec 2026 09:09:19 +0800</pubDate>
@@ -53,7 +171,7 @@
       <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a378f5687cfb860b.jpg"/><br/>没有永远的敌人 [泪]<br/>转发 @桌总：打越南前，小平先知会了美帝。。。苏联那会从美帝进口大量粮食，才能养活狗官。。。 #桌总# 。。。<br/>转发 @守正不出奇奇奇：转发微博<br/>转发 @齐都督：中苏彻底决裂后，苏联在边境陈兵百万，还扬言要核爆中国。在中苏之间，朝鲜保持中立，越南选择了苏联。苏联越南结成军事同盟，苏联可以使用越南港口。 越南进军柬埔寨，兵锋锐不可当，大有一统中南半岛之势。任由事态发展下去，越南会成为东南亚小霸王，与苏联一起对中国形成合围。中国进军越南，得到了美国以及东盟国家的一致默许，主要目的就是遏制苏联势力。中国打越南，苏联没有任何动作，是因为有美国在威慑。 <a href="https://weibo.com/5139830665/RtNYbmqLI">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a378f5687cfb860b.jpg"/></description>
     </item>
     <item>
-      <title>梁斌penny: // @DeepAgent:转发微博 @AIGC·非著名程序员:Google 刚推出一门官方课程，教你用 Gemini 4 Neon 搭 AI Agent，总共</title>
+      <title>梁斌penny: //@DeepAgent:转发微博//@AIGC·非著名程序员:Google 刚</title>
       <link>https://weibo.com/1497035431/RtS07AaET</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RtS07AaET</guid>
       <pubDate>Tue, 01 Dec 2026 09:09:19 +0800</pubDate>
@@ -314,7 +432,8 @@
       <description>被《翡翠鸟谋杀案》种草了希腊科孚岛，又跟着评论看了《德雷尔一家》。只看了两集，不是我的菜。<br/><br/>田园滤镜加的太厚了，我竟然看不进去。<br/><br/>只要换个阳光明媚的地方，把所有的问题就都没有了，生活不是这样的，所以没办法看着一家人假装岁月静好就感到治愈，真·做不到啊。<br/><br/>随手查了查，现实中德雷尔家的几个孩子后来确实一言难尽。大哥一骑绝尘但自私冷酷：底子好，其实他上岛时已经结婚，即天赋+在英国时已经完成了基本生存技能教育，他只要继续做自己就行了。<br/><br/>枪械狂热分子脾气暴躁缺乏自律，年轻时在科孚岛挥霍着母亲的抚恤金打猎，玩船，曾和当地女孩生下私生子并试图逃避责任。二战爆发返回英国后，他没有任何文凭或谋生技能，做过工厂工人，门卫，在伦敦过着近乎赤贫孤僻的生活。<br/><br/>花痴Margo果然遇人不淑，离婚后回到英国也是找不到工作；<br/><br/>连把这段经历写成童话的小弟，成年后也不是阳光开朗的动物学家。因为没有教育背景回到英国后只能在动物园做最底层的饲养员。<br/><br/>幸好小弟很有写作天赋，或许，科孚岛的世外田园生活对于终究要入世的人不一定是好事，但在精神和审美层面，它确实给了小弟一副独一无二的透镜。后来无论现实生活多么狼狈，只要他拿起笔重新戴上这副透镜，就能把一地鸡毛的生活折射出光芒。<br/><br/>低成本逃离内卷，对于大多数人都不是个选项。<br/><br/>扯远了……，看剧不能这么较真[淡淡的]。不过确实不喜欢把生活简单化的剧。 <br/><br/>（老大的冷血自私故作高深，老二老三的愚蠢平庸，四个孩子的没有责任心（完全不体谅母亲），其实有所展现。不过加上了温馨搞笑的滤镜，让人有火都不能发，好气啊……）</description>
     </item>
     <item>
-      <title>LoneSchicksal: // @浅扣扣 :转发微博</title>
+      <title>LoneSchicksal: //@浅扣扣:转发微博//@菜刀太后:
+我从小父母就常夸我，他们认为我就应该得到</title>
       <link>https://weibo.com/1645776681/RtJvSptTH</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1645776681/RtJvSptTH</guid>
       <pubDate>Mon, 30 Nov 2026 04:45:39 +0000</pubDate>
@@ -440,7 +559,7 @@
       <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/03a6be033a30f1d9.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/c3e22c37c7922919.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/e7fd02c6b04274f8.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6bbfe2e2b31970fd.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1371b42da59e6002.jpg"/><br/>MPG 威震天 来了[doge]#变形金刚#</description>
     </item>
     <item>
-      <title>评述员詹俊: #阿森纳2比2曼城# 阿森纳超话 曼城超话 对抗强度拉满、悬念拉满、争议判罚也都各执己见，一场高水准的巅峰对决。虽然都是连场平局但两队都是“赢家”，曼城超越了布</title>
+      <title>评述员詹俊: #阿森纳2比2曼城# #阿森纳# #曼城# 对抗强度拉满、悬念拉满、争议判罚也都</title>
       <link>https://weibo.com/1664207987/RtHrUymWg</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1664207987/RtHrUymWg</guid>
       <pubDate>Mon, 30 Nov 2026 00:18:45 +0000</pubDate>
@@ -450,7 +569,7 @@
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7b128ab272d3a9d6.jpg" type="image/jpeg" medium="image"/>
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/840a0f4ccf75628b.jpg" type="image/jpeg" medium="image"/>
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/20f635fb4d21fd40.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7b128ab272d3a9d6.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/840a0f4ccf75628b.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/20f635fb4d21fd40.jpg"/><br/>#阿森纳2比2曼城# 阿森纳超话 曼城超话 对抗强度拉满、悬念拉满、争议判罚也都各执己见，一场高水准的巅峰对决。虽然都是连场平局但两队都是“赢家”，曼城超越了布莱顿进占积分榜第二位，阿森纳保持了对蓝月军团的6分领先优势。双方的运动战进球都很漂亮，曼城两个都是地面配合阿森纳则是完美的空中接力。阿森纳连续两个赛季主场落后下扳平展示韧性，曼城的中场三角磨合成功，双方在高强度对抗下展示出来的能力高出其他对手，可见英超夺冠还是“枪城决”！</description>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7b128ab272d3a9d6.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/840a0f4ccf75628b.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/20f635fb4d21fd40.jpg"/><br/>#阿森纳2比2曼城# #阿森纳# #曼城# 对抗强度拉满、悬念拉满、争议判罚也都各执己见，一场高水准的巅峰对决。虽然都是连场平局但两队都是“赢家”，曼城超越了布莱顿进占积分榜第二位，阿森纳保持了对蓝月军团的6分领先优势。双方的运动战进球都很漂亮，曼城两个都是地面配合阿森纳则是完美的空中接力。阿森纳连续两个赛季主场落后下扳平展示韧性，曼城的中场新三角磨合成功，双方在高强度对抗下展示出来的能力高出其他对手，可见英超争冠还是“枪城诀”！</description>
     </item>
     <item>
       <title>梁斌penny: //@有S型曲线的高叔叔:编程：我拿rust重写一遍所有软件 //@blackorbird:OpenAI正在把网络安全当成下一个核心增长赛道，高层判断这块业务未</title>
@@ -884,7 +1003,7 @@ Yann反对轨道数据中心的论点基于一个荒谬的前</title>
       <description>Situational Awareness LP Letter 5 网页链接 </description>
     </item>
     <item>
-      <title>评述员詹俊: #曼联vs布伦特福德# 冷冷的冰雨在他脸上胡乱地拍 拼凑的防线在“噩梦剧场”糊成了一块................近</title>
+      <title>评述员詹俊: #曼联vs布伦特福德# 冷冷的冰雨在他脸上胡乱地拍 拼凑的防线在“噩梦剧场”糊成</title>
       <link>https://weibo.com/1664207987/Rtxj54HaL</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1664207987/Rtxj54HaL</guid>
       <pubDate>Sat, 28 Nov 2026 23:34:41 +0000</pubDate>
@@ -895,7 +1014,7 @@ Yann反对轨道数据中心的论点基于一个荒谬的前</title>
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/df4fd6f944d69751.jpg" type="image/jpeg" medium="image"/>
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6bc22c44ee77ad4d.jpg" type="image/jpeg" medium="image"/>
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/3a69fb74b2d46b37.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/e47dc5d1d6882648.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/df4fd6f944d69751.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6bc22c44ee77ad4d.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/3a69fb74b2d46b37.jpg"/><br/>#曼联vs布伦特福德# 冷冷的冰雨在他脸上胡乱地拍 拼凑的防线在“噩梦剧场”糊成了一块................近六十五年来首次联赛连续三轮单场丢至少4球，自1937年以来首次主场不敌布伦特福德。首发的四名后卫都犯错，中场一打就穿，进攻端缺少运气。波切蒂诺该认真评估球队实力了，曼联如今是保级队不能和对手打对攻了！ #曼联0比4布伦特福德#</description>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/e47dc5d1d6882648.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/df4fd6f944d69751.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6bc22c44ee77ad4d.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/3a69fb74b2d46b37.jpg"/><br/>#曼联vs布伦特福德# 冷冷的冰雨在他脸上胡乱地拍 拼凑的防线在“噩梦剧场”糊成了一块................近六十五年来首次联赛连续三轮单场丢至少4球，自1937年以来首次主场不敌布伦特福德。首发的四名后卫都犯错，中场一打就穿，进攻端缺少运气。波切蒂诺该认真评估球队实力了，曼联如今是保级队不能和对手打对攻战了！ #曼联0比4布伦特福德#</description>
     </item>
     <item>
       <title>sniper-china: 对了 收到短信说某个车要召回。我没细看觉得正常，之前其他品牌有过类似经历。我想的是，顺便蹭个免费洗车。刚瞎看了下，说要登</title>
@@ -1621,129 +1740,6 @@ A quick #wolverine sketch.</title>
       <author>Mia</author>
       <category>Instagram</category>
       <description>持续推进🏠</description>
-    </item>
-    <item>
-      <title>bloodydale2026: #shanghailife</title>
-      <link>https://www.instagram.com/p/DgR-XHwzp8_/</link>
-      <guid isPermaLink="false">ig:18098734388678987</guid>
-      <pubDate>Sat, 28 Nov 2026 01:51:34 +0000</pubDate>
-      <author>Bloodydale Yang</author>
-      <category>Instagram</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/032560c9bfd25195.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/032560c9bfd25195.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/032560c9bfd25195.jpg"/><br/>#shanghailife</description>
-    </item>
-    <item>
-      <title>评述员詹俊: 三連敗了................近四十七年來首次連續兩次聯賽交鋒不敵諾丁漢森林。一周一賽，爲什麽阿隆索的球隊會缺</title>
-      <link>https://weibo.com/1664207987/RtpU9xfph</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1664207987/RtpU9xfph</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>评述员詹俊</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4142287e20845c9e.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4142287e20845c9e.jpg" type="image/jpeg" medium="image"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/c15f24de81c42f69.jpg" type="image/jpeg" medium="image"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4d6ca7413e398825.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4142287e20845c9e.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/c15f24de81c42f69.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4d6ca7413e398825.jpg"/><br/>三連敗了................近四十七年來首次連續兩次聯賽交鋒不敵諾丁漢森林。一周一賽，爲什麽阿隆索的球隊會缺少對抗强度和逼搶力度？不停調配中的防綫最終發現最靠譜的中衛是後腰凱塞多。唯一的安慰說荷蘭中鋒埃梅加效率極高，三場英超進三球。現在的切爾西和曼聯，誰更慘一些？[汗]</description>
-    </item>
-    <item>
-      <title>评述员詹俊: 今晚半夜蓝军北上客战诺丁汉森林，替他们担心[允悲]。#詹俊称有阿隆索治下的切尔西有两大问题# #绿茵狂想#</title>
-      <link>https://weibo.com/1664207987/Rtmc1EXTg</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1664207987/Rtmc1EXTg</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>评述员詹俊</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5b374031d4ee2c97.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5b374031d4ee2c97.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5b374031d4ee2c97.jpg"/><br/>今晚半夜蓝军北上客战诺丁汉森林，替他们担心[允悲]。#詹俊称有阿隆索治下的切尔西有两大问题# #绿茵狂想#<br/>转发 @咪咕体育：#詹俊称有阿隆索治下的切尔西有两大问题#<br/>英超联赛第11轮，切尔西主场1-4完败于利兹联。切尔西主帅主帅阿隆索上了本节目的黑榜。@评述员詹俊 表示阿隆索目前有两个大问题，一个是过于依赖若昂·佩德罗、凯塞多和拉克鲁瓦组成的中轴线，另一个则是在阵型上的不断摇摆。<br/>五大联赛全分析，《绿茵狂想》尽皆有！快上@咪咕视频 一起看！<br/>#绿茵狂想# 咪咕足球的微博视频 <a href="https://weibo.com/6320391439/RtlEHd4tW">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5b374031d4ee2c97.jpg"/></description>
-    </item>
-    <item>
-      <title>评述员詹俊: 今晚七点参加这期的“绿茵狂想”，先补充一下能量。你们多久没吃过这个了？[坏笑]</title>
-      <link>https://weibo.com/1664207987/RtkOCs04V</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1664207987/RtkOCs04V</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>评述员詹俊</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/023ddefb3af8fb59.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/023ddefb3af8fb59.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/023ddefb3af8fb59.jpg"/><br/>今晚七点参加这期的“绿茵狂想”，先补充一下能量。你们多久没吃过这个了？[坏笑]</description>
-    </item>
-    <item>
-      <title>梁斌penny: 我终于知道怎么采集数据了[允悲]</title>
-      <link>https://weibo.com/1497035431/RtmGLEOGu</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RtmGLEOGu</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de063d935a17ac0a.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de063d935a17ac0a.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de063d935a17ac0a.jpg"/><br/>我终于知道怎么采集数据了[允悲]<br/>转发 @傅盛：Karpathy让AI花7小时把美国做成《文明》地图，一个半成品引来20多国网友接力 #跟傅盛学AI# #AIGC# #大有学问# #文明# #编程# 傅盛的微博视频 <a href="https://weibo.com/1554710050/Rtmf9yTbD">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de063d935a17ac0a.jpg"/></description>
-    </item>
-    <item>
-      <title>梁斌penny: 小心腰子[允悲]//@霜叶:3000人？大买卖啊……//@达克鸭唐:全国唯一!中国+缅甸跨国马拉松报名开启!
-这个跑过去</title>
-      <link>https://weibo.com/1497035431/RtmG0n7WL</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RtmG0n7WL</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de858dfb960ac5ef.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de858dfb960ac5ef.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de858dfb960ac5ef.jpg"/><br/>小心腰子[允悲]<br/>转发 @霜叶：3000人？大买卖啊……<br/>转发 @达克鸭唐：全国唯一!中国+缅甸跨国马拉松报名开启!<br/>这个跑过去能回来么[允悲]<br/>转发 @达克鸭唐：全国唯一!中国+缅甸跨国马拉松报名开启!<br/>这个跑过去能回来么[允悲] <a href="https://weibo.com/7519706333/Rtmgv4PtM">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/de858dfb960ac5ef.jpg"/></description>
-    </item>
-    <item>
-      <title>梁斌penny: 有些大模型厂商，某些方面可能很强，但是数据方面验收标准低，出价能力差，慢慢就被淘</title>
-      <link>https://weibo.com/1497035431/Rtm1FC3N9</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/Rtm1FC3N9</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <description>有些大模型厂商，某些方面可能很强，但是数据方面验收标准低，出价能力差，慢慢就被淘汰了，其实钱不是没花，花了，但是没花到位，显卡算力用了巨款，数据方面省几毛钱坏了大事，得不偿失，这些年，这种情况，我看到的实在是太多了。。<br/><br/>所以更愿意服务标准高的大厂，标准越高，越有干劲。。</description>
-    </item>
-    <item>
-      <title>梁斌penny: 越是头部模型，数据验收标准越高，一切都是高标准，最后战线拉齐，整体质量就高，没短板。。</title>
-      <link>https://weibo.com/1497035431/Rtm0vxbHa</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/Rtm0vxbHa</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <description>越是头部模型，数据验收标准越高，一切都是高标准，最后战线拉齐，整体质量就高，没短板。。</description>
-    </item>
-    <item>
-      <title>梁斌penny: 唉呀，现在真是不能买新车了，直接上二手是最好的</title>
-      <link>https://weibo.com/1497035431/RtlQRFRTT</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RtlQRFRTT</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8d0ca4ef3e4eab59.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8d0ca4ef3e4eab59.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8d0ca4ef3e4eab59.jpg"/><br/>唉呀，现在真是不能买新车了，直接上二手是最好的<br/>转发 @辜璐：花小钱办大事，5万淘到70万的车？<br/><br/>#曾经80万的车现在卖5万# 热搜主人公来了，我的5万老途锐+2万轻改。 辜璐的微博视频 <a href="https://weibo.com/1192966660/RtiU2eiyR">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8d0ca4ef3e4eab59.jpg"/></description>
-    </item>
-    <item>
-      <title>sniper-china: 第一次上抖音看直播间，不好意思，豆包推荐的。
-
-看了会就烦，让主播直接选，报价。折腾了一会，学会了直播买东西。
-
-我想我</title>
-      <link>https://weibo.com/2215128543/RtnQild7c</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RtnQild7c</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>sniper-china</author>
-      <category>微博</category>
-      <description>第一次上抖音看直播间，不好意思，豆包推荐的。<br/><br/>看了会就烦，让主播直接选，报价。折腾了一会，学会了直播买东西。<br/><br/>我想我还是去淘宝和多多再看看。<br/><br/>直播吵死了，不适合我。</description>
-    </item>
-    <item>
-      <title>sniper-china: 这？吸引女性喝白酒？ 下次找个女性朋友喝喝试试。</title>
-      <link>https://weibo.com/2215128543/Rtn11s3Ew</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/Rtn11s3Ew</guid>
-      <pubDate>Sat, 28 Nov 2026 07:41:51 +0800</pubDate>
-      <author>sniper-china</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b036c2154f220353.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b036c2154f220353.jpg" type="image/jpeg" medium="image"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b51c95afeea5f6f0.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b036c2154f220353.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b51c95afeea5f6f0.jpg"/><br/>这？吸引女性喝白酒？ 下次找个女性朋友喝喝试试。</description>
     </item>
   </channel>
 </rss>
