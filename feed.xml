@@ -4,7 +4,19 @@
     <title>博主更新追踪 (Instagram + 小红书 + 微博 + X)</title>
     <link>https://www.instagram.com/</link>
     <description>Dayou 追踪的 Instagram、小红书、微博与 X 博主更新</description>
-    <lastBuildDate>Sat, 19 Dec 2026 04:35:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:13:26 +0000</lastBuildDate>
+    <item>
+      <title>评述员詹俊: #英超##利物浦##热刺# 今晚24：30大直播开始，在@咪咕视频 搭档张指和李国旭指导解说利物浦vs热刺。强强较量成绩不理想、主场进攻端效率低，这两个问题仍然</title>
+      <link>https://weibo.com/1664207987/RwEJurkoq</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1664207987/RwEJurkoq</guid>
+      <pubDate>Sat, 19 Dec 2026 17:00:00 +0800</pubDate>
+      <author>评述员詹俊</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/011860711d344ad3.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/011860711d344ad3.jpg" type="image/jpeg" medium="image"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6a9b524e8681b04e.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/011860711d344ad3.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6a9b524e8681b04e.jpg"/><br/>#英超##利物浦##热刺# 今晚24：30大直播开始，在@咪咕视频 搭档张指和李国旭指导解说利物浦vs热刺。强强较量成绩不理想、主场进攻端效率低，这两个问题仍然困扰着红军。主帅伊劳拉这个赛季终于激活了维尔茨，信任新人尼奥尼也取得效果，但球队还有很多未能发挥潜力的球员，能否保持在积分榜前四甚至向前一步？要指望他们的表现。热刺也有进球难的烦恼，但本赛季对阵“六大”成员，他们总有好表现。今晚的英超又是“越夜越疯狂”！</description>
+    </item>
     <item>
       <title>松松發文物君: 大英秘藏：战国错银铜管</title>
       <link>https://www.xiaohongshu.com/explore/6b2548ac000000002501f9b3</link>
@@ -167,13 +179,13 @@
       <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5f5d9a3d5ec4603a.jpg"/><br/>这个问题之前是怎么通过检测的？要继续追查啊//@八大山债人:涨停。。。#债见#。。。<br/>转发 @八大山债人：涨停。。。#债见#。。。<br/>转发 @琉璃厂人：江淮周一得跌停了吧[笑cry] <a href="https://weibo.com/5316433888/RwCYfj0wI">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5f5d9a3d5ec4603a.jpg"/></description>
     </item>
     <item>
-      <title>梁斌penny: Anthropic发布的最新报告显示，AI在编程和数据分析领域的应用正在快速增长，企业级客户的付费意愿明显提升。这对整个AI行业都是一个积极信号。</title>
+      <title>梁斌penny: 刚看了 A 厂 12 月 15 号发的那份报告《Evidence from scaling agents at Anthropic》。前两天我还说，我厂基本在“</title>
       <link>https://weibo.com/1497035431/RwD9B363m</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RwD9B363m</guid>
       <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
       <author>梁斌penny</author>
       <category>微博</category>
-      <description>Anthropic发布的最新报告显示，AI在编程和数据分析领域的应用正在快速增长，企业级客户的付费意愿明显提升。这对整个AI行业都是一个积极信号。</description>
+      <description>刚看了 A 厂 12 月 15 号发的那份报告《Evidence from scaling agents at Anthropic》。前两天我还说，我厂基本在“真人员工和 AI 同事协作”这一步，看完 A 厂家底，发现人家已经把 AI 兵团干到 8 比 1 了。5300 名员工，内部平台上任意时刻同时跑着 4.3 万个 Agent。<br/><br/>这个报告有3个点，特别值得思考。<br/><br/>1. 别再当工具用，给 Agent 配岗位说明书<br/>A厂把内部 Agent 岗位都分清楚了，编码、数据科学、研究、安全各有配置，配专门的工具、数据、长期记忆、权限边界。Claude 写 Claude，Claude 审 Claude，Claude 审人，人审 Claude，互检闭环跑起来了。效果是，工程产出翻了 8 倍，代码合并量翻了 3 倍。<br/><br/>2. 8 个 Agent 干活，人类只需要当好一个工头<br/>以前工程师时间一半写代码一半开会，现在编码让 Agent 干了，工程师腾出手搞规划、拆任务、审结果、扛责任。8 比 1 的配置里，人干的是管理活，不是执行活。<br/><br/>3. 一年攒一套家底，从小事让 Agent 先把你了解透<br/>A厂今年攒下了 Claude Code、Skills、Managed Agents 三件套：先给员工一个编码 Agent，再教它技能，最后搭平台让它上岗干活。顺序很清楚，先给工具，再给技能，最后给岗位。<br/><br/>反观我厂，其实底子不差，各种 Agent 已经在内部跑起来了，缺的是把岗位、权限、互检这一套真正落下去。工具人人都有，但谁负责、出了问题找谁、质量怎么保证，这些还没有完全理顺。<br/><br/>说到底，AI 兵团的战斗力不取决于模型有多强，而取决于组织愿不愿意为它重新设计流程。谁先把这套流程跑通，谁就先吃到红利。<br/><br/>这也是我最近一直在想的问题：个人也好，团队也好，要把 AI 当同事，而不是当搜索引擎。用得越早，磨合得越好，差距就拉得越大。<br/><br/>报告里还有很多细节，值得慢慢看。尤其是互检上。</description>
     </item>
     <item>
       <title>sniper-china: 唐老师说得对，学术圈的风气确实需要整顿//@钟鸿钧:唐老师这篇文章写得很好，值得一读</title>
@@ -196,22 +208,28 @@
       <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/36915c0e224dbeee.jpg"/><br/>[吃瓜]<br/>转发 @央视新闻：【我国成功发射一箭多星】今天，我国在酒泉卫星发射中心使用长征系列运载火箭，成功将多颗卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。此次任务是长征系列运载火箭的又一次成功发射，标志着我国航天事业再上新台阶。 <a href="https://weibo.com/2656274875/RwCXb7G0D">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/36915c0e224dbeee.jpg"/></description>
     </item>
     <item>
-      <title>sniper-china: 这篇文章分析得很透彻，推荐大家看看，关于当前经济形势的判断我基本认同。</title>
+      <title>sniper-china: 如果你无知，可以理解。如果你愚蠢，就好好学习，如果你坏，请你找余大嘴领钱 不过他只会打你一耳光。
+
+网页链接</title>
       <link>https://weibo.com/2215128543/RwDOPdmMG</link>
       <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RwDOPdmMG</guid>
       <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
       <author>sniper-china</author>
       <category>微博</category>
-      <description>这篇文章分析得很透彻，推荐大家看看，关于当前经济形势的判断我基本认同。</description>
+      <description>如果你无知，可以理解。如果你愚蠢，就好好学习，如果你坏，请你找余大嘴领钱 不过他只会打你一耳光。<br/><br/>网页链接</description>
     </item>
     <item>
-      <title>sniper-china: 最近在思考一个问题：为什么很多看似合理的政策，执行起来效果却大打折扣？关键还是在于激励机制的设计。基层执行者面临的考核压力和实际工作之间存在矛盾，这个问题不解决</title>
+      <title>sniper-china: 把做好的牛扒和大杂烩炒饭（白菜心 鸡蛋 蟹黄蟹肉 海参等）给两位主子端上。
+
+我自己还要去煮碗面，当然我也给自己加三个土鸡蛋和两条男足标配食品。
+
+等我端面条出</title>
       <link>https://weibo.com/2215128543/RwDLtbNzH</link>
       <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RwDLtbNzH</guid>
       <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
       <author>sniper-china</author>
       <category>微博</category>
-      <description>最近在思考一个问题：为什么很多看似合理的政策，执行起来效果却大打折扣？关键还是在于激励机制的设计。基层执行者面临的考核压力和实际工作之间存在矛盾，这个问题不解决，再好的政策也会走样。</description>
+      <description>把做好的牛扒和大杂烩炒饭（白菜心 鸡蛋 蟹黄蟹肉 海参等）给两位主子端上。<br/><br/>我自己还要去煮碗面，当然我也给自己加三个土鸡蛋和两条男足标配食品。<br/><br/>等我端面条出来吃，两位已经吃完了，谈笑风声ing<br/><br/>我听不懂妇联的来龙去脉，就听见儿子说RDJ, 等我喝一口面汤时，听见了奥本海默。<br/><br/>你还知道奥本海默？我问儿子<br/><br/>儿子说，诺兰的电影啊 我还没看<br/><br/>哎，要谈奥本海默，那我可以和他谈九十分钟。<br/><br/>钢铁侠也可以变身科学家啊。<br/><br/>#复联5 滥用死亡##电影奥本海默##RDJ#</description>
     </item>
     <item>
       <title>sniper-china: 胡总说得对，舆论场需要理性声音//@MC拳王:支持胡总</title>
@@ -225,13 +243,13 @@
       <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/af4f5afc60c40791.jpg"/><br/>胡总说得对，舆论场需要理性声音//@MC拳王:支持胡总<br/>转发 @MC拳王：支持胡总<br/>转发 @胡锡进：最近网上一些言论过于情绪化，我们需要保持理性。看问题要全面，不能只看一面。中国的发展成就来之不易，大家应该珍惜。 <a href="https://weibo.com/1989660417/RwoBQz6Hv">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/af4f5afc60c40791.jpg"/></description>
     </item>
     <item>
-      <title>LoneSchicksal: SOX指数最近走势很强，半导体板块整体都在涨。AI需求拉动存储和算力芯片，短期看还有空间，但要注意追高风险。</title>
+      <title>LoneSchicksal: SOX回到50日均线, Anthropic市值干到2万亿美元, 然后ai叙事仍然是bubble burst~~[偷笑][偷笑][偷笑]</title>
       <link>https://weibo.com/1645776681/RwE3jCGnw</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1645776681/RwE3jCGnw</guid>
       <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
       <author>LoneSchicksal</author>
       <category>微博</category>
-      <description>SOX指数最近走势很强，半导体板块整体都在涨。AI需求拉动存储和算力芯片，短期看还有空间，但要注意追高风险。</description>
+      <description>SOX回到50日均线, Anthropic市值干到2万亿美元, 然后ai叙事仍然是bubble burst~~[偷笑][偷笑][偷笑]</description>
     </item>
     <item>
       <title>LoneSchicksal: [笑cry][笑cry]</title>
@@ -445,6 +463,53 @@
       <author>LoneSchicksal</author>
       <category>微博</category>
       <description>Past Automation and Future AI: How Weak Links Tame the Growth Explosion 网页链接 </description>
+    </item>
+    <item>
+      <title>linahu5415</title>
+      <link>https://www.instagram.com/p/DhHoPXrAv87ujIAvSTPNJ4SXW7fzUGajagb7lQ0/</link>
+      <guid isPermaLink="false">ig:17893204530624721</guid>
+      <pubDate>Fri, 18 Dec 2026 21:57:05 +0000</pubDate>
+      <author>Mia</author>
+      <category>Instagram</category>
+      <description>(无配文)</description>
+    </item>
+    <item>
+      <title>linahu5415</title>
+      <link>https://www.instagram.com/p/DhHn_y8AEE5bsCxaSV1ZP0EuJYs2fcOUcyPbW80/</link>
+      <guid isPermaLink="false">ig:18126270263057328</guid>
+      <pubDate>Fri, 18 Dec 2026 21:54:57 +0000</pubDate>
+      <author>Mia</author>
+      <category>Instagram</category>
+      <description>(无配文)</description>
+    </item>
+    <item>
+      <title>linahu5415</title>
+      <link>https://www.instagram.com/p/DhHn9W_gjLa8pbETX-yvfklDkwDoP4kNr-F8b00/</link>
+      <guid isPermaLink="false">ig:18125398249948791</guid>
+      <pubDate>Fri, 18 Dec 2026 21:54:36 +0000</pubDate>
+      <author>Mia</author>
+      <category>Instagram</category>
+      <description>(无配文)</description>
+    </item>
+    <item>
+      <title>linahu5415</title>
+      <link>https://www.instagram.com/p/DhHn7CfgtwDdx2xsrdlMxn5AghAyYcKwDmqXyM0/</link>
+      <guid isPermaLink="false">ig:17962338309276156</guid>
+      <pubDate>Fri, 18 Dec 2026 21:54:18 +0000</pubDate>
+      <author>Mia</author>
+      <category>Instagram</category>
+      <description>(无配文)</description>
+    </item>
+    <item>
+      <title>quahkm: Sketching #wolverine at @japancomicartexpo</title>
+      <link>https://www.instagram.com/reel/DhHgOJuRmrR/</link>
+      <guid isPermaLink="false">ig:17929991892445070</guid>
+      <pubDate>Fri, 18 Dec 2026 20:47:31 +0000</pubDate>
+      <author>Alan Quah</author>
+      <category>Instagram</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7b0da804300e7848.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7b0da804300e7848.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7b0da804300e7848.jpg"/><br/>Sketching #wolverine at @japancomicartexpo</description>
     </item>
     <item>
       <title>评述员詹俊: 曼联超话 曼联冬窗引援预算不多，中卫与左后卫的位置是必须补强的，如果条件允许再补充一名中锋。从海外引援存在适应期的问题，</title>
@@ -1659,15 +1724,6 @@
       <description>(无配文)</description>
     </item>
     <item>
-      <title>linahu5415</title>
-      <link>https://www.instagram.com/p/DhCDf8OhZvtsOeCaMxGqihWqxAst6YKzQGYBQo0/</link>
-      <guid isPermaLink="false">ig:18129879800299968</guid>
-      <pubDate>Wed, 16 Dec 2026 17:59:50 +0000</pubDate>
-      <author>Mia</author>
-      <category>Instagram</category>
-      <description>(无配文)</description>
-    </item>
-    <item>
       <title>小白哥乌拉诺斯: 今天的这个视频是真特么傻，刚发就被限制评论了？谁给限的？算了今天这个事儿就先这么算了。我只想说，这群人真是太坏了。</title>
       <link>https://weibo.com/1918541453/Rw7Ju54q0</link>
       <guid isPermaLink="false">weibo:https://weibo.com/1918541453/Rw7Ju54q0</guid>
@@ -1720,65 +1776,6 @@
       <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4fa15ec456ad6d48.jpg" type="image/jpeg"/>
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4fa15ec456ad6d48.jpg" type="image/jpeg" medium="image"/>
       <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4fa15ec456ad6d48.jpg"/><br/>今天和朋友聊起来，突然想起来好久没发过这种视频了。</description>
-    </item>
-    <item>
-      <title>评述员詹俊: #阿森纳#冬窗补强，阿森纳肯定会在左边锋的位置引援。莱比锡RB的挪威国脚努萨是本季五大联赛到目前为止的“过人王”，各项赛事相加已经有10球9助攻，对方开价一亿欧</title>
-      <link>https://weibo.com/1664207987/Rwez4kHgF</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1664207987/Rwez4kHgF</guid>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0800</pubDate>
-      <author>评述员詹俊</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/99d43046ef55b1b5.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/99d43046ef55b1b5.jpg" type="image/jpeg" medium="image"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1acd480d2fbcd07b.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/99d43046ef55b1b5.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1acd480d2fbcd07b.jpg"/><br/>#阿森纳#冬窗补强，阿森纳肯定会在左边锋的位置引援。莱比锡RB的挪威国脚努萨是本季五大联赛到目前为止的“过人王”，各项赛事相加已经有10球9助攻，对方开价一亿欧元。另外一个“绯闻对象”是皇家贝蒂斯的摩洛哥国脚阿布德，同样有不错的盘带突破能力，上赛季在西甲有10球9助攻本季也进了5球，解约金近六千万欧元。枪迷们觉得哪位更合适？</description>
-    </item>
-    <item>
-      <title>梁斌penny: 今天看展遇到一些业内人士提到，国内某视频生成公司，都是搞一些“擦边”内容，短剧出海，反正洋人那边审核标准比较低，可以随便搞。。
-
-我说这家公司是我们客户啊，买的</title>
-      <link>https://weibo.com/1497035431/RwfKM2mXJ</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RwfKM2mXJ</guid>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <description>今天看展遇到一些业内人士提到，国内某视频生成公司，都是搞一些“擦边”内容，短剧出海，反正洋人那边审核标准比较低，可以随便搞。。<br/><br/>我说这家公司是我们客户啊，买的都是合规视频数据[允悲]，不大可能干出格的事情吧。</description>
-    </item>
-    <item>
-      <title>梁斌penny: 能卖到香港也是本事了，香港食品安全监管很严格的//@牛叔:[并不简单][并不简单]，仔细想想。连香港都不放过，更不禁想。//@八大山债人:多大点事。。。//@R</title>
-      <link>https://weibo.com/1497035431/RwfAAkXzA</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RwfAAkXzA</guid>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1eb1e2e1adc7011a.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1eb1e2e1adc7011a.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1eb1e2e1adc7011a.jpg"/><br/>能卖到香港也是本事了，香港食品安全监管很严格的<br/>转发 @牛叔：[并不简单][并不简单]，仔细想想。连香港都不放过，更不禁想。<br/>转发 @八大山债人：多大点事。。。<br/>转发 @Rex牙醫：艹<br/>转发 @路人路：。。。天下大同了<br/>转发 @我的昵称不记得了：#食品安全# 哈尔滨福润肉类加工有限公司生产的“福润”牌冷冻猪肉，竟然卖到了香港！ <a href="https://weibo.com/6608447499/RwcgLh7bF">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1eb1e2e1adc7011a.jpg"/></description>
-    </item>
-    <item>
-      <title>梁斌penny: 我又进一步学习了一下这个视频，Seedance的成本优势确实很大，字节的AI Infra确实是降维打击。查看图片</title>
-      <link>https://weibo.com/1497035431/Rwfvn0zOa</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/Rwfvn0zOa</guid>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b9c13a58da4579c0.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b9c13a58da4579c0.jpg" type="image/jpeg" medium="image"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a1ec39e5641c81a1.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b9c13a58da4579c0.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a1ec39e5641c81a1.jpg"/><br/>我又进一步学习了一下这个视频，Seedance的成本优势确实很大，字节的AI Infra确实是降维打击。查看图片<br/>转发 @梁斌penny：梁汝波今天在大会上说的信息，我仔细思考了下。<br/><br/>“Seedance视频生成只占字节推理Tokens总量的1.4%，高性能计算资源几乎全砸在大语言模型Scaling上。更绝的是，他们把5年前的旧芯片重新集成互联，单颗成本才30美元，根本不用抢训练大模型的高规格芯片。”<br/><br/>我之前还在想，是不是先生成720P再靠超分辨率拉到1080P，所以算力占比才这么低？现在看，除了分辨率优化，复用旧芯片、解耦模型架构这些技术组合拳，才是把视频生成成本打下来的关键。<br/><br/>AI视频生成的算力战争，原来拼的不只是堆新卡，更是怎么把旧资源榨出最大价值。这个是万万没有想到的，那么seedance肯定是挣钱了，大家说呢。 <a href="https://weibo.com/1497035431/Rwfl5k7pw">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a1ec39e5641c81a1.jpg"/></description>
-    </item>
-    <item>
-      <title>梁斌penny: 梁汝波今天在大会上说的信息，我仔细思考了下。
-
-“Seedance视频生成只占字节推理Tokens总量的1.4%，高性能计算资源几乎全砸在大语言模型Scalin</title>
-      <link>https://weibo.com/1497035431/Rwfl5k7pw</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/Rwfl5k7pw</guid>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a1ec39e5641c81a1.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a1ec39e5641c81a1.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/a1ec39e5641c81a1.jpg"/><br/>梁汝波今天在大会上说的信息，我仔细思考了下。<br/><br/>“Seedance视频生成只占字节推理Tokens总量的1.4%，高性能计算资源几乎全砸在大语言模型Scaling上。更绝的是，他们把5年前的旧芯片重新集成互联，单颗成本才30美元，根本不用抢训练大模型的高规格芯片。”<br/><br/>我之前还在想，是不是先生成720P再靠超分辨率拉到1080P，所以算力占比才这么低？现在看，除了分辨率优化，复用旧芯片、解耦模型架构这些技术组合拳，才是把视频生成成本打下来的关键。<br/><br/>AI视频生成的算力战争，原来拼的不只是堆新卡，更是怎么把旧资源榨出最大价值。这个是万万没有想到的，那么seedance肯定是挣钱了，大家说呢。</description>
     </item>
   </channel>
 </rss>
