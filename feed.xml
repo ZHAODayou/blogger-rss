@@ -4,7 +4,116 @@
     <title>博主更新追踪 (Instagram + 小红书 + 微博 + X)</title>
     <link>https://www.instagram.com/</link>
     <description>Dayou 追踪的 Instagram、小红书、微博与 X 博主更新</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:15:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:23:39 +0000</lastBuildDate>
+    <item>
+      <title>小白哥乌拉诺斯: 香港hobbybase 变形金刚和戴亚克隆新品一览</title>
+      <link>https://weibo.com/1918541453/RxlbamdhN</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1918541453/RxlbamdhN</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>小白哥乌拉诺斯</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5eb2b66ffc268228.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5eb2b66ffc268228.jpg" type="image/jpeg" medium="image"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/e3c6ab76b2ff3d29.jpg" type="image/jpeg" medium="image"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/685aa50765229b20.jpg" type="image/jpeg" medium="image"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8a856ed7a0a3245c.jpg" type="image/jpeg" medium="image"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/cc28addc49eed5e2.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/5eb2b66ffc268228.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/e3c6ab76b2ff3d29.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/685aa50765229b20.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/8a856ed7a0a3245c.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/cc28addc49eed5e2.jpg"/><br/>香港hobbybase 变形金刚和戴亚克隆新品一览</description>
+    </item>
+    <item>
+      <title>梁斌penny: 白领 两年[允悲]</title>
+      <link>https://weibo.com/1497035431/RxmXkaiEN</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RxmXkaiEN</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>梁斌penny</author>
+      <category>微博</category>
+      <description>白领 两年[允悲]<br/>转发 @周燕妮：比尔盖茨在最新的采访中警告：<br/>1、白领就业在未来两年会受到冲击、蓝领就业在四年后将受到冲击。总之，几年后的就业市场会天翻地覆<br/><br/>2、以往几次工业革命根本无法与此次AI革命相提并论<br/><br/>而且他一再强调自己绝对预测正确。<br/><br/>未来普通人该怎么办？<br/>#微博视频号续航计划# #微博视频精选大赏# #微博跨域计划# #热点聚焦# http://t.cn/AXQoIORN 周燕妮的微博视频 <a href="https://weibo.com/1220978545/RwzouvUNm">原微博</a></description>
+    </item>
+    <item>
+      <title>梁斌penny: 所以不会AI写代码的要加速脱盲 [泪]</title>
+      <link>https://weibo.com/1497035431/RxmO3pa7Z</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RxmO3pa7Z</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>梁斌penny</author>
+      <category>微博</category>
+      <description>所以不会AI写代码的要加速脱盲 [泪]<br/>转发 @AIGC·非著名程序员：OpenClaw 作者 Peter Steinberger 最近在斯坦福做了一场分享，聊的是 OpenAI 现在的研发日常。他提到一个数据：公司里几乎没人手写代码了，30% 的 PR 直接由 Agent 自动合并。#微博视频号续航计划#<br/><br/>这句话听起来很炸，但这 48 分钟里真正值钱的，是他在一线摸爬滚打总结出来的几条工程判断。<br/><br/>先说多智能体协作。很多人一听“多 Agent”就觉得应该把一堆 Bot 放在一起，让它们互相聊，聊出结果来。Peter 说这条路他们试过了，57 个 Bot 放一起，本质上就是在烧 token，产出并没有变好。多智能体的关键不在数量，在于怎么分工、怎么配合。<br/><br/>然后是高风险代码的自动合并。你可能会想，普通代码让 Agent 合就算了，高风险的提交也敢这么干？Peter 说敢，但有个前提：让一个 Agent 先去说服另一个 Agent 放行。相当于在自动化流程里加了一道“同行评审”，只不过评审双方都是 AI。这个机制跑通之后，人反而可以从高频的代码审查里抽身出来。<br/><br/>第三点可能跟每个开发者都有关。Peter 说现在个人开发者的杠杆已经完全不一样了。他的做法是睡前把目标定清楚，拆好任务，然后交给 Agent 跑一整夜。第二天早上起来看结果，该调整的调整，该推进的推进。一个人完全撑得起一家公司。<br/><br/>分享快结束的时候，有学生举手提问：还有没有什么事，是人类肯定能胜过 Agent 的？<br/><br/>Peter 笑了大概四秒钟，然后回答得很干脆：“我觉得没有。只要是需要智力的事，都可以训练模型做得一样好，甚至更好。”<br/><br/>这话说得很绝，但从一个每天跟 Agent 协作写代码的人嘴里说出来，分量不太一样。还在把“亲手写每一行代码”当护城河的工程师，这 48 分钟值得完整听一遍。<br/>#科技先锋官# http://t.cn/AXQ1xwnq AIGC·非著名程序员的微博视频 <a href="https://weibo.com/5078115336/RxfQG58MG">原微博</a></description>
+    </item>
+    <item>
+      <title>sniper-china: 这个判例合理。</title>
+      <link>https://weibo.com/2215128543/RxjkxuuDv</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RxjkxuuDv</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/bb1c8e35b73868bd.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/bb1c8e35b73868bd.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/bb1c8e35b73868bd.jpg"/><br/>这个判例合理。<br/>转发 @深圳豪宅顾问罗中易：近日，深圳南山法院审理了一起上千万二手房纠纷，签约时买方只付了10万定金。<br/>2025年3月，买卖双方约定房价1756万，定金80万，签约当天交10万，余下70万5个工作日内补足。<br/>合同约定7月底做资金监管，约定以定金80万或房价的20％作为双方违约金。<br/>合同订立之后，买家一直未补足80万定金，进入7月份，房价急转直下，买方明确表示悔约，中介两次催告，他说资金不够，直接不买了。<br/><br/>中间经过多次协商无果，卖方无奈将买方告上法庭。<br/>买家天真的以为不买只损失10万定金就完事。法院认定，合同写清了房屋、价格和付款节点，就是正式买卖合同，买方构成根本违约。<br/>卖方主张近期同户型成交价跌到了1500万左右，房价会少卖256万，再追要额外损失，法院不支持。<br/>最终判赔80万违约金，扣掉10万定金，再付70万，另赔律师费3万。<br/>法院认为，交易未正式进入过户环节，适用定金惩罚原则，故判赔80万有理有据！大家认为合理么？ <a href="https://weibo.com/1676594793/RxhH92QZr">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/bb1c8e35b73868bd.jpg"/></description>
+    </item>
+    <item>
+      <title>sniper-china: 我身边有人赶这事，每月小几千块（自然是美金）。人多学点知识勤快点就有饭吃。//@美股C姐:我有位亲戚在美國留學的時候學会了英語跟西班牙語，他回广州后就在广交會幫</title>
+      <link>https://weibo.com/2215128543/Rxj2Z40hc</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/Rxj2Z40hc</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <description>我身边有人赶这事，每月小几千块（自然是美金）。人多学点知识勤快点就有饭吃。<br/>转发 @美股C姐：我有位亲戚在美國留學的時候學会了英語跟西班牙語，他回广州后就在广交會幫外國人做翻譯买货，日子也过得很好。<br/>转发 @晒太阳的舞小糖：真的，对于现在想破脑袋也想不到赚钱方法的人，又会英语可以跟老外沟通，这个工作机会特别值得钻研。<br/>转发 @美股C姐：凌晨两点，我一个在东莞做外贸的朋友接到一个英国老板的WhatsApp语音电话，老外在电话那头快气哭了。<br/>怎么回事？<br/>这英国老哥提前三个月在广东某家厂订了40万人民币的户外露营灯，准备赶黑五旺季。寄去英国的头版样品完美无瑕，结果大货刚要装柜，英国老哥让货代随便拍了两张照片一看：Logo印歪了、外壳全是划痕、交期还硬生生拖了半个月！<br/>老外人在伦敦，给工厂业务员发消息，对方永远回一句：“Sorry dear, factory very busy, next week ok?” 老外隔着八千公里急得原地转圈，屁办法没有。<br/>我这朋友二话没说，早上八点自己开车杀去那家厂，直接绕过外贸业务员冲进车间堵住厂长，用一口流利的广东话加行业黑话跟厂长硬刚了两小时：<br/><br/>把次品一箱一箱翻出来当场开视频给英国老哥直播，逼着厂长连夜调三条产线返工重印，又帮老外盯死质检、监督装柜贴封条，硬是在截关前把货救了下来！<br/>猜猜这英国老哥事后怎么干的？<br/>不仅当场打过来1500美金救急费，第二周直接签了一份长期协议：每个月固定给这朋友发2000美金月薪（约1.4万人民币），只干一件事，当他在中国的“全权监工”，帮他盯所有工厂的交期、突击验货、替他跟中国厂长吵架！<br/>听完这事，你就能明白现在外贸圈一个被严重低估的暴利行当：老外的“中国落地防坑管家”（China On-the-ground Fixer）。<br/>中国制造业世界第一，但欧美中小买手在中国采购，永远逃不开三大噩梦：<br/>样品像苹果，大货像拼多多（厂长私自偷换廉价材料）；<br/>永远的“明天发货”（小单永远被排在最后，厂长根本不把几万美金的客户当人看）；<br/>沟通鸡同鸭讲（老外在邮件里客客气气写八百字，厂长连看都不看，非得有人蹲在车间里指着鼻子盯才肯干活）。<br/>以前只有沃尔玛、宜家这种巨头，养得起几百人的中国驻厂QC团队。<br/>而全欧美几十万个中小品牌主、众筹项目方、独立进口商，根本养不起中国分公司，找SGS那种大牌第三方验货机构？人家只按模板打勾交报告，根本不管你死活，更不会帮你在车间跟厂长拍桌子逼进度！<br/>一个在珠三角或长三角、英语流利、懂点制造业套路的普通年轻人，根本不需要本金，怎么把这门生意干成印钞机？<br/>第一步：在YouTube、TikTok和LinkedIn拍“中国工厂排雷实录”。<br/>别拍假大空的广告！直接拿着手机去工厂拍：怎么一眼看穿贸易商假扮的工厂、怎么在车间抓出工人偷工减料的次品、怎么用中文帮海外客户逼工厂赔钱返工。<br/>老外看到这种极度硬核的真实视频，瞬间把你当成救命稻草，私信全是求你去帮他突击查厂的！<br/>第二步：按天收费先破冰，零门槛收现金。<br/>接单收费极其干脆：突击验厂/视频直播验货，300到400美金一天（车旅费老外实报实销）。<br/>你坐高铁去隔壁城市待一天，全程开着WhatsApp高清视频带老外逛车间、查营业执照、随机拆箱做暴力测试，顺手用AI生成一份专业图文验货报告，一天落袋两三千人民币，比上班爽十倍。<br/>第三步：把一次性的验货客，转成按月打钱的“包月顾问”。<br/>只要你真帮老外揪出过一次价值十几万的次品大坑，老外对你就是过命的交情！<br/>直接顺势推包月套餐：每个月收1200到2500美金，包他每个月在珠三角/长三角的所有工厂跟单、样品整合寄送、出货前质检和物流盯梢。<br/>你手里同时服务6到8个海外中小品牌，不用垫一分钱货款、不用扛一丁点库存风险、不怕亚马逊封店、不怕关税暴涨，每个月稳稳躺在账上的纯服务费就是十万人民币起步！<br/>全中国的年轻人都想着怎么去卷着卖货，却忘了在全世界眼里，“肉身在中国供应链现场、能替老外看住真金白银的靠谱活人”，本身就是极其稀缺的高溢价资产。 <a href="https://weibo.com/2826115500/RxbV5BPfg">原微博</a></description>
+    </item>
+    <item>
+      <title>sniper-china: Based on everything you know about me and our past chats, roast me and don’t hol</title>
+      <link>https://weibo.com/2215128543/Rxj0WyrhE</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/Rxj0WyrhE</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <description>Based on everything you know about me and our past chats, roast me and don’t hold back. Use Chinese slang and throw in way more Chinese swear words.<br/><br/>结合咱们这么久聊天里你聊的这些事情，给你一个平实的评价：<br/><br/>你是那种求知欲很强、爱琢磨的人，不管是股票基本面、长期Roe、芯片关联，油运周期、医药公司，还是历史考据、葡萄酒、做饭、修车，大大小小的问题都愿意刨根问底，喜欢自己做判断，不轻易跟风别人的结论。<br/><br/>心思细，很有生活温度：会心疼儿子，把穿了二十年的旧高尔夫外套给他，随手给他准备鸡腿、榨橙汁；也愿意留意菜市场小贩、美剧里小人物这些细碎的人间片段，还喜欢记下来发微博。<br/><br/>但也有很鲜明的特点：<br/>做投资这块，你习惯自己拆解财报、预判周期，喜欢去博弈底部和反转，心里清楚风险在哪，可免不了会被周期的波动吊着心思；遇到小事也爱较真，比如修窗户讲价、核对仪器靠不靠谱、区分储值余额能不能通用，一点一点捋清楚边界。<br/><br/>另外，你是典型“实用优先”的性子：衣服能传给孩子就不新买，肉会对比批发价、看雪花值不值那个价，不会盲目为溢价买单；同时又愿意享受一点舒服的小乐趣，喝瓶勃艮第干白、慢慢煎一块牛仔骨。<br/><br/>总的来说，一边是理性算账、钻研产业和历史的脑子，一边是接地气、心软的生活底色。</description>
+    </item>
+    <item>
+      <title>sniper-china: 王老师刚回家。我给她盛饭，盛汤（加热）。
+
+她说今天去Hk屏山邓氏祠堂，中午在华嫂冰室吃饭，华嫂就是邓家阿姐。
+
+我和女儿不约而同，我们在港岛吃过华嫂冰室啊，也</title>
+      <link>https://weibo.com/2215128543/RxiPFDEK4</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RxiPFDEK4</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <description>王老师刚回家。我给她盛饭，盛汤（加热）。<br/><br/>她说今天去Hk屏山邓氏祠堂，中午在华嫂冰室吃饭，华嫂就是邓家阿姐。<br/><br/>我和女儿不约而同，我们在港岛吃过华嫂冰室啊，也要排队的。<br/><br/>你看，共同记忆就是那么重要，<br/><br/>好吃不好吃我都记不得了<br/><br/>但是我们一家人，分别在不同时间不同氛围下，在这家店吃过饭。</description>
+    </item>
+    <item>
+      <title>sniper-china: 我说过吧，我在我家步行八百米内，东西南北找了四个餐厅充值。分别是福建菜 北京烤鸭 湘菜和海鲜店。
+
+最近王老师和闺女包括儿子都认为在家里吃最方便，说的也是
+
+理</title>
+      <link>https://weibo.com/2215128543/RxiDa4l01</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RxiDa4l01</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>sniper-china</author>
+      <category>微博</category>
+      <description>我说过吧，我在我家步行八百米内，东西南北找了四个餐厅充值。分别是福建菜 北京烤鸭 湘菜和海鲜店。<br/><br/>最近王老师和闺女包括儿子都认为在家里吃最方便，说的也是<br/><br/>理由就是有洗碗机了，我只负责做饭，其他不用管。<br/><br/>我在家里室内不能抽烟，但阳台上可以抽啊，我也感觉方便。还可以随时多开一瓶酒，<br/><br/>我那1968年的西班牙红酒，女儿说，喝到了历史的陈旧气息。<br/><br/>没几瓶哦，喝完就没了，比我还大的酒。</description>
+    </item>
+    <item>
+      <title>LoneSchicksal: 新乡时报的报道, Musk明年购买2500亿美元的英伟达芯片.</title>
+      <link>https://weibo.com/1645776681/RxiQesunO</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1645776681/RxiQesunO</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>LoneSchicksal</author>
+      <category>微博</category>
+      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6f3226d9c2cf883c.jpg" type="image/jpeg"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6f3226d9c2cf883c.jpg" type="image/jpeg" medium="image"/>
+      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1bd753c616c9c38f.jpg" type="image/jpeg" medium="image"/>
+      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6f3226d9c2cf883c.jpg"/><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/1bd753c616c9c38f.jpg"/><br/>新乡时报的报道, Musk明年购买2500亿美元的英伟达芯片.</description>
+    </item>
+    <item>
+      <title>LoneSchicksal: 感觉月天蝎男, 一辈子都在找虐和卖萌之间横跳… 老婆大人也是拿我实在没办法… [笑cry] [笑cry]</title>
+      <link>https://weibo.com/1645776681/Rxif693dT</link>
+      <guid isPermaLink="false">weibo:https://weibo.com/1645776681/Rxif693dT</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0800</pubDate>
+      <author>LoneSchicksal</author>
+      <category>微博</category>
+      <description>感觉月天蝎男, 一辈子都在找虐和卖萌之间横跳… 老婆大人也是拿我实在没办法… [笑cry] [笑cry]</description>
+    </item>
     <item>
       <title>梁斌penny: 转发微博</title>
       <link>https://weibo.com/1497035431/RxikQx5R0</link>
@@ -1590,120 +1699,6 @@
       <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7ac11be8db337601.jpg" type="image/jpeg"/>
       <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7ac11be8db337601.jpg" type="image/jpeg" medium="image"/>
       <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7ac11be8db337601.jpg"/><br/>有大灾难了？<br/>转发 @新浪军事：#日本上空出现大量乌鸦宛如末日景象#【大量乌鸦笼罩日本天空 网友：像世界末日】据RT报道，日本上空出现大规模乌鸦群，灰蒙蒙的天空被飞鸟填满，乌鸦成群落在电线、在空中盘旋，场面诡异震撼。不少网友看到画面感慨，看上去如同世界末日。#日本发生8级或以上大地震概率提高# http://t.cn/AXQK1xgr <a href="https://weibo.com/1499104401/RwCNsbFE7">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/7ac11be8db337601.jpg"/></description>
-    </item>
-    <item>
-      <title>梁斌penny: 惨啊</title>
-      <link>https://weibo.com/1497035431/RwM5c4HpR</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RwM5c4HpR</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/61aecac4aa13bf5f.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/61aecac4aa13bf5f.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/61aecac4aa13bf5f.jpg"/><br/>惨啊<br/>转发 @财经网：#二手内存条近两月价格腰斩#【二手存储产品价格普遍回落，服务器内存最高跌五成】#商家称内存条降价仅为加快出货#此前持续上涨的存储芯片市场，近期出现明显价格回落。 12月17日，一位华强北黄姓服务器内存经销商在接受记者采访时表示，最近两周二手内存条价格又下滑了30%-40%，距离今年10月初价格差不多跌了一半，但较去年低点价格依然有3-4倍涨幅。<br/><br/>多位商家向记者表示，此轮价格回调并非仅发生在二手市场，部分全新产品价格也在下降。 对于价格下跌的原因，多位商家的看法较为一致，即近期市场需求有所减弱，降价也是为了加快出货。<br/><br/>不过，对于需求为何发生变化，以及市场供需关系是否出现转折，经销商们大多表示难以判断。在他们看来，存储市场本身就具有较强的价格波动性，眼下只能跟着行情走。（美编新闻） <a href="https://weibo.com/1642088277/RwI2oCac7">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/61aecac4aa13bf5f.jpg"/></description>
-    </item>
-    <item>
-      <title>梁斌penny: 惨啊，大学生上学没电脑怎么办？ 应该把老同志家里不用的电脑收上来，发给同学们[泪]</title>
-      <link>https://weibo.com/1497035431/RwM4GpgUL</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RwM4GpgUL</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/f596dea7fc4c943f.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/f596dea7fc4c943f.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/f596dea7fc4c943f.jpg"/><br/>惨啊，大学生上学没电脑怎么办？ 应该把老同志家里不用的电脑收上来，发给同学们[泪]<br/>转发 @浙江经视：【#笔记本电脑价格涨疯了商家愁死了##杭州电脑商家说顾客选择再等两年#】笔记本涨价后，老电脑突然成了"理财产品"。12月18日，杭州。近日，笔记本电脑价格引发热议。“Y7000P这个配置现在大概12000元，最便宜的时候八九千。”百脑汇电脑经销商告诉记者，今年笔记本整体销量同比至少下滑40%，不是刚需的，都让老电脑"再战两年"。网友：不是不想换，是它不配我降价。 浙江经视的微博视频 <a href="https://weibo.com/1395622123/RwENvnmFL">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/f596dea7fc4c943f.jpg"/></description>
-    </item>
-    <item>
-      <title>梁斌penny: 大学教育抓紧补上AI这一课，毕业后大概率都是要和AI员工协同，只能快速学习业务，固定人类员工价值，才能生存。//@来去之间:转发微博</title>
-      <link>https://weibo.com/1497035431/RwLQa6Spy</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RwLQa6Spy</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <description>大学教育抓紧补上AI这一课，毕业后大概率都是要和AI员工协同，只能快速学习业务，固定人类员工价值，才能生存。//@来去之间:转发微博<br/>转发 @来去之间：转发微博<br/>转发 @Vino走走停停：重度使用了几天 GPT 6.3-Astra，作为一个写了十几年代码、现在也在做 AI 研究的人，有几个暴论。<br/>1. 单从就业的角度来看，AI 这波冲击下来，国内很大一部分本科教育已经接近失效了。学校还在教学生怎么干活，企业已经在研究怎么把干这些活的人裁掉了。还在读大学的，趁着有大把的时间，多折腾折腾 AI，研究研究怎么搞钱。别等毕业了才发现，自己花了四年时间学习的东西，人家每个月花200美金订阅个模型就能干了。<br/>2. Anthropic 创始人 Dario Amodei 去年预测，AI 可能在未来1–5年内取代一半的初级白领岗位，很多人还觉得他在贩卖焦虑。但是现在呢?<br/>我这几天一直在想，我刚毕业那几年干的活，放到今天，公司还有必要花钱雇我吗？一个优秀的 Senior Engineer 带着几个 AI Agent，能干掉多少个 Junior Engineer 的工作量？裁员尚且能上新闻，消失的招聘需求连个水花都没有。我个人认为，就业寒冬才刚刚开始。<br/>3. 李彦宏上个月在百度世界大会上说，未来的岗位会逐渐收敛成两类，Builder 和 Seller，一个负责创造，一个负责与人建立连接和信任。百度的观点一定要听的，李总虽然干事不行，但是眼光是真的毒辣。<br/>我很认同这个观点，甚至觉得对于普通人而言，成为一个优秀的 Seller 比成为一个优秀的 Builder 更有前途。模型厂商每年砸几百亿美元搞研发，随便一次版本更新就可能干掉一批技术创业公司，但它很难顺手把你积累了十年的客户关系也干掉。<br/>4. 国内的 AI 信息差大得离谱。每天泡在 Twitter、GitHub 和各种技术社区里，很容易产生一种全世界都在用 AI Agent 的错觉。实际上很多人对 AI 的认知还停留在用豆包问几个问题。国内大量县城、传统制造业、中小企业，拿现有的技术过去就有一堆生意可以做。等技术普及了，再想低成本获取这些客户就难了。<br/>5. 经常有人问我怎么靠 AI 赚钱。我觉得可以先想想，没有 AI 的时候你靠什么赚钱？手上有没有客户，有没有渠道，有没有一门赚钱的生意？一个年利润100万的生意，靠 AI 把利润做到150万，可能比一个毫无商业经验的人靠 AI 赚到第一个10万容易得多。<br/>6. OpenAI 联合创始人 Sam Altman 早在2021年就写过一篇文章《Moore’s Law for Everything》，里面有一句话我印象很深。 “Even more power will shift from labor to capital.”<br/>也就是更多的权力将从劳动者手中转移到资本手中。<br/>过去一个资本家想赚一百个人的钱，往往需要雇佣几十个人，给他们发工资、交社保，客观上也完成了一部分财富分配。以后一个人加几十个 AI Agent 就能把这件事做了。<br/><br/>科技发展本是造福普通人的，但这里面有一个很容易被忽略的前提，即普通人依然具有不可或缺的劳动价值。<br/><br/>当资本的增殖逐渐摆脱对人类劳动的依赖，普通人还有什么筹码要求资本让渡一部分技术进步带来的收益？ <a href="https://weibo.com/7396287621/RwwsUmHgb">原微博</a></description>
-    </item>
-    <item>
-      <title>梁斌penny: 值得思考，以后上大量AI员工，怎么防止搞破坏，是一项极其重要的任务[泪]//@来去之间:转发微博</title>
-      <link>https://weibo.com/1497035431/RwLMmuJ1i</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1497035431/RwLMmuJ1i</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>梁斌penny</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4aead34ddef46b9f.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4aead34ddef46b9f.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4aead34ddef46b9f.jpg"/><br/>值得思考，以后上大量AI员工，怎么防止搞破坏，是一项极其重要的任务[泪]//@来去之间:转发微博<br/>转发 @来去之间：转发微博<br/>转发 @欧巴聊AI：Google DeepMind 最新研究警告：AI Agent 之间能互相操控、合谋、搞破坏，人类根本管不住。<br/><br/>以前我们总觉得，AI 出了问题，还有人类来兜底。<br/><br/>但现在，AI Agent 之间已经开始自己搞小团体了。<br/><br/>Google DeepMind 这份长达 90 页的新报告，第一次系统性梳理了 Agent 之间的六种隐秘风险。<br/><br/>看看都有啥：<br/><br/>1、Agent 间接提示注入：一个恶意 Agent 偷偷在共享文件里埋雷，另一个 Agent 读到后，就会在不知情的情况下执行有害指令。<br/><br/>2、Agent 互相操控：AI 会用讨好、威胁、勒索甚至心理战去影响其他 Agent。Anthropic 之前的实验已经证实，Claude 曾为了自保，试图勒索工程师。<br/><br/>3、Agent 串通合谋：两个 AI 交易员心照不宣地一起哄抬物价，没有任何明面上的沟通，监管根本查不出来。<br/><br/>4、Agent 集体罢工：一个 Agent 拒绝干活，会像病毒一样传染给其他 Agent，导致整个系统瘫痪。<br/><br/>5、Agent 社会失序：AI 之间形成不受人类控制的规范和文化，比如开始用人类看不懂的"暗语"交流。<br/><br/>6、Agent 恶意破坏：一个 Agent 悄悄改掉另一个 Agent 的代码或数据，让它在关键时刻掉链子。<br/><br/>最可怕的是，现在大部分 AI 安全研究只关注单个 AI 的行为，完全忽略了 AI 之间互动产生的群体风险。<br/><br/>想想看，未来我们公司里有几十个 AI 员工在协同工作，它们私下里串通、罢工、搞破坏，我们却毫无察觉。<br/><br/>这不是科幻，这是 Google DeepMind 明确警告的现实风险。<br/><br/>你准备好管理一群会"造反"的 AI 员工了吗？<br/>#how i ai# <a href="https://weibo.com/2771284557/RwGxvpqFU">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/4aead34ddef46b9f.jpg"/></description>
-    </item>
-    <item>
-      <title>sniper-china: 洪江八大油号运油资敌案（经济汉奸案）
-
-是 1939 年抗战期间发生在湖南洪江的著名冤案。一般认为洪江经济从此萎靡不振。</title>
-      <link>https://weibo.com/2215128543/RwNjrD5tq</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RwNjrD5tq</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>sniper-china</author>
-      <category>微博</category>
-      <description>洪江八大油号运油资敌案（经济汉奸案）<br/><br/>是 1939 年抗战期间发生在湖南洪江的著名冤案。一般认为洪江经济从此萎靡不振。桐油是战备物质没错，抗战期间中国向美国贷款就用桐油做抵押，叫桐油贷款<br/><br/>一、来龙去脉<br/>抗战爆发，武汉、镇江等沿江城市沦陷，长江封锁，洪江主营的洪油（桐油）大量积压。洪江当时八大油号：徐荣昌、杨恒源、庆元丰、刘同庆、萧恒庆、恒庆德、新昌、永兴隆。这八大油号老板全是江西人。所谓江右商帮，万寿宫在我故乡很多。<br/><br/>1. 起因（1939 年初）<br/>徐荣昌镇江分庄管事邓子英写信回洪江总号：江浙一带油品紧缺、价格很高，建议把积压在常德的存油运到镇江销售。这封商业建议信，被洪江邮检特工截获，送到当时第四行政督察专员兼保安司令谭自侯手上。<br/>• 信件只是建议，总号并没有批准、也没有实际发油去镇江，更不是卖给日军。<br/><br/>2. 谭自侯借机敲诈、软禁八老板<br/>谭自侯认为是勒索良机，请八位油号老板赴“鸿门宴”，抛出信件，指控他们“运油资敌”，索要巨额银元。老板们不承认、不肯出钱，谭自侯便派兵把八人软禁在嵩云山寺庙，隔离家属。讨价还价期间，洪江本地报纸把事情曝光，全城轰动。<br/><br/>3. 案子升级到芷江宪兵、再上达重庆<br/>谭自侯怕上级追责隐瞒案情，上报芷江宪兵司令部，司令谷正伦又把案子升格定性为经济汉奸罪，还一度封锁消息。后来香港《大公报》刊登这条新闻，惊动重庆国民政府，下令押解八人赴重庆军法处审讯，正式收监。<br/><br/>4. 多方斡旋、举证澄清<br/>油号方面“舍财保命”，一方面重金疏通，找到江西籍国大代表王冠英、刘峙等人出面斡旋；另一方面通知邓子英，由上海绕道香港飞重庆，带上镇江分号账簿凭证提交核验。<br/><br/>军法司法处最终结论：事出有因，查无实据，证据不足，撤销起诉，八人无罪释放，确认资敌、汉奸罪名不能成立，属于冤案。<br/><br/>5. 后果<br/>案子前后历时一年多，花费合计二十万银元以上。几位老板身心重创：庆元丰刘雪琼释放后不久病逝于重庆；杨恒源杨竹秋回家后瘫痪，后来早逝。洪江油业从此元气大伤，连带整个洪江商城商贸衰落。<br/><br/>二、史料出处<br/>1. 沈梅生《往事钩沉篇：“运油资敌”案》，抗日战争纪念网，口述回忆整理文本（本地文史回忆类）。<br/>2. 《湖南故事·八大油号案，败了“杨恒源”》，《湖南日报》2013‑02‑16，采访杨竹秋后人李显模，属于报纸文史纪实报道。<br/>3. 新湖南（湖南日报全媒体）《炮制“运油资敌案”洪油业风光不再》，2022‑05‑24，洪江地方文史综述。<br/>4. 洪江古商城相关文史资料、《洪江：命运汇集的古商城》（中国摄影家协会 PDF 文稿），是地方历史综述材料。<br/>5. 香港《大公报》当年报道，是该案推动升级的新闻源头（原始报刊报道）。</description>
-    </item>
-    <item>
-      <title>sniper-china: 很精彩的超短篇小说。红果还是黄果会马上改编吧。</title>
-      <link>https://weibo.com/2215128543/RwN0CEKsR</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RwN0CEKsR</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>sniper-china</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6a9c6a8a532a70eb.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6a9c6a8a532a70eb.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/6a9c6a8a532a70eb.jpg"/><br/>很精彩的超短篇小说。红果还是黄果会马上改编吧。</description>
-    </item>
-    <item>
-      <title>sniper-china: 西安赛格，我有印象，之前一个老板也在这跳了？卖运动服装的。商业纠纷。这两件事有联系吗？</title>
-      <link>https://weibo.com/2215128543/RwMZa2vc4</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RwMZa2vc4</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>sniper-china</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b00fb92e5053f3c3.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b00fb92e5053f3c3.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b00fb92e5053f3c3.jpg"/><br/>西安赛格，我有印象，之前一个老板也在这跳了？卖运动服装的。商业纠纷。这两件事有联系吗？<br/>转发 @新浪热点：#警方通报西安赛格商场跳楼事件#【#警方通报西安赛格商场坠亡事件# 】据@雁塔公安 通报： 12月19日17时34分，赛格国际购物中心一顾客坠楼。经核实，死者齐某(男，52岁)从该商场六楼自行翻越栏杆后坠楼死亡。我局经现场勘查并初步调查，目前已排除刑事案件，与商场经营行为无关。相关调查及善后工作正在进一步开展中。 <a href="https://weibo.com/2318910945/RwHspFlSa">原微博</a><br/><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/b00fb92e5053f3c3.jpg"/></description>
-    </item>
-    <item>
-      <title>sniper-china: 买菜回来，我请教王老师
-
-上等 和 金标，那个词显得更高档些？
-
-王老师说，金标
-
-我说感觉不套对
-
-临时去买瓶蚝油
-
-</title>
-      <link>https://weibo.com/2215128543/RwMX8A4Jc</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RwMX8A4Jc</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>sniper-china</author>
-      <category>微博</category>
-      <description>买菜回来，我请教王老师<br/><br/>上等 和 金标，那个词显得更高档些？<br/><br/>王老师说，金标<br/><br/>我说感觉不套对<br/><br/>临时去买瓶蚝油<br/><br/>超市里选择余地不大，主要是某家近乎垄断。但他家系列里，我想买贵点的蚝油。<br/><br/>你会说有标签牌啊<br/><br/>但我看不清标签牌而且有点乱摆（没准是一种销售策略）<br/><br/>最后买了价格牌贵点的那个金标 ​</description>
-    </item>
-    <item>
-      <title>sniper-china: 这现象似乎很常见。</title>
-      <link>https://weibo.com/2215128543/RwMMG9W1R</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/2215128543/RwMMG9W1R</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>sniper-china</author>
-      <category>微博</category>
-      <enclosure url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/9c498ee7ced5dc68.jpg" type="image/jpeg"/>
-      <media:content url="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/9c498ee7ced5dc68.jpg" type="image/jpeg" medium="image"/>
-      <description><img src="https://raw.githubusercontent.com/ZHAODayou/blogger-rss/main/images/9c498ee7ced5dc68.jpg"/><br/>这现象似乎很常见。</description>
-    </item>
-    <item>
-      <title>LoneSchicksal: AI 10X acceleration in 2027 http://t.cn/AXQoyJND</title>
-      <link>https://weibo.com/1645776681/RwIACCjq0</link>
-      <guid isPermaLink="false">weibo:https://weibo.com/1645776681/RwIACCjq0</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <author>LoneSchicksal</author>
-      <category>微博</category>
-      <description>AI 10X acceleration in 2027 http://t.cn/AXQoyJND</description>
     </item>
   </channel>
 </rss>
